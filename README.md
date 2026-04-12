@@ -4,19 +4,26 @@
   <b>Data Analyst</b> • Python • SQL • Machine Learning • Power BI
 </p>
 
+<!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=4CAF50&center=true&vCenter=true&width=500&lines=Aspiring+Data+Analyst;Machine+Learning+Enthusiast;Power+BI+Dashboard+Builder;Turning+Data+into+Insights" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=00C853&center=true&vCenter=true&width=550&lines=Aspiring+Data+Analyst;Machine+Learning+Enthusiast;Power+BI+Dashboard+Builder;Turning+Data+into+Insights" />
 </p>
 
+<!-- Subtle Wave Animation -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:00B0FF&height=100&section=header"/>
+</p>
+
+<!-- Social Badges -->
 <p align="center">
   <a href="mailto:uttamstm15122005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://linkedin.com/in/YOUR-LINK">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Uttam15122005">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
@@ -24,8 +31,10 @@
 
 ## 👋 About Me
 
-I am a **B.Tech Computer Science student** and an **aspiring Data Analyst** with a strong foundation in Python, Machine Learning, and Data Visualization.  
-I enjoy working with real-world datasets to uncover insights and support **data-driven decision making**.
+I am a **B.Tech Computer Science student** and an **aspiring Data Analyst**  
+with strong skills in **Python, Machine Learning, and Data Visualization**.  
+
+💡 I enjoy solving real-world problems using data and building meaningful insights.
 
 ---
 
@@ -35,46 +44,61 @@ I enjoy working with real-world datasets to uncover insights and support **data-
   <img src="https://skillicons.dev/icons?i=python,cpp,git,github" />
 </p>
 
-**Languages:** Python, SQL, C++  
-**Data Analysis:** Pandas, NumPy, Data Cleaning, EDA  
-**Visualization:** Power BI, Excel, Matplotlib, Seaborn  
-**Machine Learning:** Scikit-learn  
-**Tools:** Git, GitHub, Jupyter Notebook  
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PowerBI-F2C811?style=flat&logo=Power%20BI&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white"/>
+</p>
+
+---
+
+## 🎥 Project Demo (Optional but 🔥)
+
+<p align="center">
+  <a href="https://your-demo-link.com">
+    <img src="https://img.shields.io/badge/▶ Watch Project Demo-00C853?style=for-the-badge"/>
+  </a>
+</p>
+
+<!-- You can replace this with your GIF -->
+<p align="center">
+  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="500"/>
+</p>
 
 ---
 
 ## 📊 Projects
 
 ### 🔹 Breast Cancer Detection (Machine Learning)
-- Built a classification model using Logistic Regression  
-- Performed data preprocessing and feature selection  
-- Achieved high accuracy  
+- Logistic Regression model  
+- Data preprocessing & feature engineering  
+- High accuracy achieved  
 
 ### 🔹 E-Commerce Data Analysis (Power BI)
-- Analyzed sales data to identify trends  
-- Created dashboards using Power BI and Excel  
-- Generated insights on revenue and customer behavior  
+- Interactive dashboards  
+- Sales trend analysis  
+- Business insights  
 
 ### 🔹 Online Course Analysis Dashboard
-- Cleaned and analyzed course dataset  
-- Built interactive dashboards  
-- Identified trends in pricing, ratings, and engagement  
+- Data cleaning & visualization  
+- Trend analysis (pricing, ratings, engagement)  
 
 ---
 
 ## 🎯 Current Focus
 
-- Improving SQL and Advanced Data Analysis  
-- Building real-world dashboard projects  
-- Exploring Machine Learning applications  
+- Advanced SQL & Data Analytics  
+- Real-world dashboard projects  
+- Machine Learning applications  
 
 ---
 
 ## 🤝 Open To
 
 - Data Analyst Internships  
-- Entry-level Data roles  
-- Collaboration on data projects  
+- Entry-level roles  
+- Open-source collaboration  
 
 ---
 
@@ -86,6 +110,11 @@ I enjoy working with real-world datasets to uncover insights and support **data-
 
 ---
 
+<!-- Footer Animation -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Uttam15122005&label=Profile%20Views&color=4CAF50&style=flat" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B0FF,100:00C853&height=100&section=footer"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Uttam15122005&label=Profile%20Views&color=00C853&style=flat" />
 </p>
