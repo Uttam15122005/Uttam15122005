@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="mailto:uttamstm15122005@gmail.com">Email</a> •
-  <a href="https://linkedin.com/in/YOUR-LINK">LinkedIn</a> •
+  <a href="https://www.linkedin.com/in/uttam-kumar-a26630341/">LinkedIn</a> •
   <a href="https://github.com/Uttam15122005">GitHub</a>
 </p>
 
