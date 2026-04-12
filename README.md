@@ -9,22 +9,9 @@
   <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=00C853&center=true&vCenter=true&width=550&lines=Aspiring+Data+Analyst;Machine+Learning+Enthusiast;Power+BI+Dashboard+Builder;Turning+Data+into+Insights" />
 </p>
 
-<!-- Subtle Wave Animation -->
+<!-- Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:00B0FF&height=100&section=header"/>
-</p>
-
-<!-- Social Badges -->
-<p align="center">
-  <a href="mailto:uttamstm15122005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/YOUR-LINK">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Uttam15122005">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:00B0FF&height=120&section=header"/>
 </p>
 
 ---
@@ -34,7 +21,7 @@
 I am a **B.Tech Computer Science student** and an **aspiring Data Analyst**  
 with strong skills in **Python, Machine Learning, and Data Visualization**.  
 
-💡 I enjoy solving real-world problems using data and building meaningful insights.
+💡 I enjoy working with real-world datasets to uncover insights and support **data-driven decision making**.
 
 ---
 
@@ -53,17 +40,10 @@ with strong skills in **Python, Machine Learning, and Data Visualization**.
 
 ---
 
-## 🎥 Project Demo (Optional but 🔥)
+## 🎥 Project Demo (Real Work)
 
 <p align="center">
-  <a href="https://your-demo-link.com">
-    <img src="https://img.shields.io/badge/▶ Watch Project Demo-00C853?style=for-the-badge"/>
-  </a>
-</p>
-
-<!-- You can replace this with your GIF -->
-<p align="center">
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="500"/>
+  <img src="https://your-gif-link.gif" width="600"/>
 </p>
 
 ---
@@ -71,18 +51,19 @@ with strong skills in **Python, Machine Learning, and Data Visualization**.
 ## 📊 Projects
 
 ### 🔹 Breast Cancer Detection (Machine Learning)
-- Logistic Regression model  
-- Data preprocessing & feature engineering  
-- High accuracy achieved  
+- Built a classification model using Logistic Regression  
+- Performed data preprocessing and feature selection  
+- Achieved high accuracy  
 
 ### 🔹 E-Commerce Data Analysis (Power BI)
-- Interactive dashboards  
-- Sales trend analysis  
-- Business insights  
+- Analyzed sales data to identify trends  
+- Created dashboards using Power BI and Excel  
+- Generated insights on revenue and customer behavior  
 
 ### 🔹 Online Course Analysis Dashboard
-- Data cleaning & visualization  
-- Trend analysis (pricing, ratings, engagement)  
+- Cleaned and analyzed course dataset  
+- Built interactive dashboards  
+- Identified trends in pricing, ratings, and engagement  
 
 ---
 
@@ -102,17 +83,33 @@ with strong skills in **Python, Machine Learning, and Data Visualization**.
 
 ---
 
-## 📫 Contact
+## 🐍 Contribution Graph (Real Data)
 
-- 📧 Email: uttamstm15122005@gmail.com  
-- 💻 GitHub: https://github.com/Uttam15122005  
-- 🔗 LinkedIn: https://linkedin.com/in/YOUR-LINK  
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Uttam15122005/Uttam15122005/output/github-contribution-grid-snake.svg" />
+</p>
 
 ---
 
-<!-- Footer Animation -->
+## 📫 Contact
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B0FF,100:00C853&height=100&section=footer"/>
+  <a href="mailto:uttamstm15122005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/YOUR-LINK">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Uttam15122005">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<!-- Footer Wave -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B0FF,100:00C853&height=120&section=footer"/>
 </p>
 
 <p align="center">
