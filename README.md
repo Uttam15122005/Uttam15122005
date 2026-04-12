@@ -1,5 +1,7 @@
 <h1 align="center">Uttam Kumar</h1>
-<h3 align="center">Data Analyst | Python • SQL • Machine Learning • Power BI</h3>
+<p align="center">
+  Data Analyst | Python • SQL • Machine Learning • Power BI
+</p>
 
 <p align="center">
   <a href="mailto:uttamstm15122005@gmail.com">Email</a> •
@@ -9,63 +11,56 @@
 
 ---
 
-## 👨‍💻 Profile
-Aspiring Data Analyst with strong foundations in Python, Machine Learning, and Data Visualization.  
-Focused on building data-driven solutions that solve real-world problems and deliver measurable impact.
+## 👋 About Me
+I am a B.Tech Computer Science student and an aspiring Data Analyst with a strong foundation in Python, Machine Learning, and Data Visualization.  
+I enjoy working with real-world datasets to uncover insights and support data-driven decision making.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Skills
 
 **Languages:** Python, SQL, C++  
-**Data Analysis:** Pandas, NumPy, EDA, Data Cleaning  
+**Data Analysis:** Pandas, NumPy, Data Cleaning, EDA  
 **Visualization:** Power BI, Excel, Matplotlib, Seaborn  
 **Machine Learning:** Scikit-learn  
 **Tools:** Git, GitHub, Jupyter Notebook  
 
 ---
 
-## 📊 Key Projects
+## 📊 Projects
 
-### 🔹 Breast Cancer Detection (Machine Learning)
-- Built classification model using Logistic Regression  
-- Performed data preprocessing and feature engineering  
+### Breast Cancer Detection (Machine Learning)
+- Built a classification model using Logistic Regression  
+- Performed data preprocessing and feature selection  
 - Achieved high accuracy  
 
-### 🔹 E-Commerce Data Analysis (Power BI)
-- Designed interactive dashboards  
-- Identified sales trends and customer behavior  
+### E-Commerce Data Analysis (Power BI)
+- Analyzed sales data to identify trends  
+- Created dashboards using Power BI and Excel  
+- Generated insights on revenue and customer behavior  
 
-### 🔹 Online Course Analysis Dashboard
-- Analyzed course data (pricing, ratings, engagement)  
-- Delivered actionable insights using Power BI  
-
----
-
-## 📈 GitHub Overview
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Uttam15122005&show_icons=true&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uttam15122005&layout=compact&hide_border=true" />
-</p>
+### Online Course Analysis Dashboard
+- Cleaned and analyzed course dataset  
+- Built interactive dashboards  
+- Identified trends in pricing, ratings, and engagement  
 
 ---
 
 ## 🎯 Current Focus
-- Advanced Data Analytics  
-- Machine Learning Projects  
-- Real-world datasets & dashboards  
+- Improving SQL and Advanced Data Analysis  
+- Building real-world dashboard projects  
+- Exploring Machine Learning applications  
 
 ---
 
-## 🤝 Opportunities
-Open to **Data Analyst Internships** and **Entry-Level Roles**
+## 🤝 Open To
+- Data Analyst Internships  
+- Entry-level Data roles  
+- Collaboration on data projects  
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Uttam15122005&label=Profile%20Views&style=flat" />
-</p>
+## 📫 Contact
+- Email: uttamstm15122005@gmail.com  
+- GitHub: https://github.com/Uttam15122005  
+- LinkedIn: https://linkedin.com/in/YOUR-LINK  
