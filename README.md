@@ -1,377 +1,289 @@
-<div align="center">
+<h1 align="center">⚡ Uttam Kumar</h1>
 
-# ⚡ UTTAM KUMAR
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=800&color=00C853&center=true&vCenter=true&width=750&lines=AI+Engineer;Generative+AI+Engineer;LLM+%7C+RAG+%7C+AI+Agents;Machine+Learning+Engineer;Building+Production-Ready+AI+Systems" />
+</p>
 
-### 🤖 AI Engineer • Generative AI • LLM • RAG • AI Agents
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,50:00B0FF,100:7B2FF7&height=130&section=header&text=Artificial%20Intelligence%20Engineer&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=70"/>
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=23&duration=2200&pause=700&color=00F7FF&center=true&vCenter=true&width=850&lines=AI+Engineer;Generative+AI+Engineer;LLM+Engineer;RAG+%7C+AI+Agents+%7C+Vector+Search;Building+Intelligent+AI+Systems;Turning+AI+Models+Into+Real+Products" />
+<p align="center">
+  <a href="mailto:uttamstm15122005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/uttam-kumar-a26630341/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Uttam15122005">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&text=AI%20ENGINEERING&fontSize=45&fontColor=ffffff&animation=twinkling&color=0:00F7FF,50:7B2FF7,100:00FF88&section=header"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 🧠 `THINK → BUILD → DEPLOY → SCALE`
-
-<img src="https://img.shields.io/badge/AI-ENGINEER-00F7FF?style=for-the-badge&logo=robot&logoColor=black"/>
-<img src="https://img.shields.io/badge/GENERATIVE-AI-7B2FF7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM-ENGINEERING-00FF88?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-SYSTEMS-FF6F00?style=for-the-badge"/>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-<img align="right" width="360" src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/ai.gif"/>
-
-```python
-class AIEngineer:
-
-    name = "Uttam Kumar"
-
-    role = "AI / Generative AI Engineer"
-
-    interests = [
-        "Large Language Models",
-        "Retrieval Augmented Generation",
-        "AI Agents",
-        "Machine Learning",
-        "Computer Vision",
-        "AI APIs",
-        "LLM Deployment"
-    ]
-
-    currently_building = [
-        "RAG Applications",
-        "LLM Applications",
-        "AI Agents",
-        "AI APIs"
-    ]
-
-    goal = "Turn AI models into real-world products"
-```
-
-I am a **Computer Science student and AI Engineer** focused on building intelligent and practical AI systems.
-
-My primary interests are **Generative AI, LLMs, RAG pipelines, embeddings, vector databases, AI agents, machine learning and AI API development.**
-
-🚀 I enjoy taking emerging AI technologies and turning them into **usable, scalable applications**.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Uttam15122005&label=Profile%20Views&color=00C853&style=for-the-badge" />
+</p>
 
 ---
 
-# 🧠 AI ENGINEERING ARCHITECTURE
+## 🧠 About Me
 
-<div align="center">
+<img align="right" width="350" src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/ai.gif"/>
+
+Hi! I'm **Uttam Kumar**, a Computer Science student and **AI / Generative AI Engineer** focused on building intelligent, scalable and production-ready AI applications.
+
+I work with **LLMs, RAG pipelines, embeddings, vector databases, AI agents and machine learning systems**.
+
+🚀 My goal is to transform emerging AI models into useful real-world products and APIs.
 
 ```text
-                    ┌─────────────────────────┐
-                    │       USER / CLIENT     │
-                    └────────────┬────────────┘
-                                 │
-                                 ▼
-                    ┌─────────────────────────┐
-                    │       AI API / APP      │
-                    └────────────┬────────────┘
-                                 │
-                    ┌────────────▼────────────┐
-                    │      AI ORCHESTRATION   │
-                    │   LangChain / LlamaIndex│
-                    └────────────┬────────────┘
-                                 │
-               ┌─────────────────┼─────────────────┐
-               ▼                 ▼                 ▼
-        ┌─────────────┐   ┌─────────────┐   ┌─────────────┐
-        │    RAG      │   │ AI AGENTS   │   │    TOOLS    │
-        └──────┬──────┘   └──────┬──────┘   └──────┬──────┘
-               │                 │                 │
-               ▼                 ▼                 ▼
-        ┌──────────────────────────────────────────────┐
-        │              LLM / AI MODEL                  │
-        │     Open Source Models / APIs / Fine-Tuning │
-        └──────────────────────┬───────────────────────┘
-                               │
-                               ▼
-                     ┌───────────────────┐
-                     │  Vector Database  │
-                     │ Embeddings/Search │
-                     └───────────────────┘
-```
-
-</div>
-
----
-
-# 🚀 TECH STACK
-
-## 🤖 Generative AI
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LLMs-00F7FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-7B2FF7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Agents-00FF88?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Embeddings-FF1493?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Vector%20Search-00B0FF?style=for-the-badge"/>
-
-</div>
-
-<br>
-
-```text
-✓ Large Language Models
-✓ Retrieval Augmented Generation
-✓ Prompt Engineering
-✓ Embeddings
-✓ Semantic Search
-✓ Vector Databases
-✓ AI Agents
-✓ Document Intelligence
-✓ LLM Evaluation
-✓ Fine-Tuning
-✓ LoRA / QLoRA
-✓ Multimodal AI
+AI Engineering
+     │
+     ├── Generative AI
+     │    ├── LLMs
+     │    ├── RAG
+     │    ├── Prompt Engineering
+     │    └── AI Agents
+     │
+     ├── Machine Learning
+     │    ├── Model Development
+     │    ├── Evaluation
+     │    └── Feature Engineering
+     │
+     ├── AI Infrastructure
+     │    ├── Model Deployment
+     │    ├── APIs
+     │    ├── Docker
+     │    └── Cloud / GPU
+     │
+     └── Data
+          ├── Python
+          ├── SQL
+          └── Data Processing
 ```
 
 ---
 
-# 🧩 AI FRAMEWORKS
+## 🚀 AI Engineering Stack
 
-<div align="center">
+### 🤖 Generative AI & LLM
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,git,github,docker,fastapi,linux" />
+<p align="center">
 
-<br><br>
+<img src="https://img.shields.io/badge/LLM-Models-7B2FF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-Systems-00C853?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI-Agents-00B0FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt-Engineering-FF6F00?style=for-the-badge"/>
+
+</p>
+
+* Large Language Models
+* Retrieval-Augmented Generation
+* Prompt Engineering
+* Embeddings
+* Vector Search
+* AI Agents
+* LLM Evaluation
+* Fine-Tuning / LoRA / QLoRA
+* Document Intelligence
+* Multimodal AI
+
+---
+
+### 🧩 Frameworks & Libraries
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,git,github,docker,fastapi" />
+
+</p>
+
+<p align="center">
 
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Transformers-FFCC00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/FAISS-Vector%20Search-00A98F?style=for-the-badge"/>
 
-</div>
+</p>
 
 ---
 
-# ☁️ AI CLOUD & DEPLOYMENT
+## ☁️ AI Infrastructure & Cloud
 
-<div align="center">
+<p align="center">
 
 <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,linux" />
 
-</div>
+</p>
 
-```text
-Cloud Deployment
-      │
-      ├── GPU Inference
-      ├── Model Serving
-      ├── REST APIs
-      ├── FastAPI
-      ├── Docker
-      ├── Authentication
-      ├── API Management
-      └── Inference Optimization
-```
+* Cloud AI Deployment
+* GPU Inference
+* Dockerized AI Applications
+* REST APIs
+* FastAPI
+* Model Serving
+* AI Application Deployment
+* API Authentication
+* Inference Optimization
 
 ---
 
-# 🧠 MACHINE LEARNING
+## 🧠 Machine Learning
 
-<div align="center">
+<p align="center">
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn" />
 
-</div>
+</p>
 
 * Supervised Learning
 * Classification
 * Regression
 * Feature Engineering
-* Data Preprocessing
 * Model Evaluation
+* Data Preprocessing
 * Model Optimization
-* Computer Vision
 
 ---
 
-# 🗄️ DATA & DATABASES
+## 🗄️ Data & Databases
 
-<div align="center">
+<p align="center">
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
 
-<br><br>
+</p>
+
+<p align="center">
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
-</div>
+</p>
 
 ---
 
-# 🔥 FEATURED AI PROJECTS
+# 🔥 Featured AI Projects
 
-## 🤖 01 — RAG AI ASSISTANT
+## 🤖 1. Production RAG AI Assistant
+
+> Intelligent document question-answering system powered by LLM + RAG.
+
+**Architecture**
 
 ```text
-                 DOCUMENTS
-                     │
-                     ▼
-              Document Loader
-                     │
-                     ▼
-                  Chunking
-                     │
-                     ▼
-                Embeddings
-                     │
-                     ▼
-              Vector Database
-                     │
-                     ▼
-                 Retriever
-                     │
-                     ▼
-                    LLM
-                     │
-                     ▼
-               AI RESPONSE
+Documents
+    ↓
+Document Loader
+    ↓
+Chunking
+    ↓
+Embeddings
+    ↓
+Vector Database
+    ↓
+Retriever
+    ↓
+LLM
+    ↓
+AI Response
 ```
 
-### ⚡ Features
+### Technologies
 
-* Document Question Answering
-* Semantic Search
-* Vector Retrieval
-* Context-Aware Responses
-* LLM Integration
-* API Support
-
-**Stack:** `Python` `LangChain` `Embeddings` `Vector DB` `LLM` `FastAPI`
+`Python` `LangChain` `Embeddings` `Vector DB` `LLM` `FastAPI`
 
 ---
 
-# 🧠 02 — CUSTOM LLM / FINE-TUNING
+## 🧠 2. Custom LLM / Fine-Tuning Project
+
+Building specialized AI models using open-source LLMs.
+
+### Pipeline
 
 ```text
 Dataset
-   │
-   ▼
-Data Cleaning
-   │
-   ▼
+   ↓
+Cleaning
+   ↓
 Tokenization
-   │
-   ▼
+   ↓
 Fine-Tuning
-   │
-   ▼
+   ↓
 Evaluation
-   │
-   ▼
-LoRA / QLoRA
-   │
-   ▼
+   ↓
 Quantization
-   │
-   ▼
+   ↓
 Model Serving
-   │
-   ▼
+   ↓
 REST API
 ```
 
-### ⚡ Technologies
+### Technologies
 
 `Python` `PyTorch` `Transformers` `Hugging Face` `LoRA` `QLoRA`
 
 ---
 
-# 🕵️ 03 — AI DOCUMENT INTELLIGENCE
+## 🕵️ 3. AI Document Intelligence
 
-AI-powered document analysis system.
+AI system for extracting and analyzing information from documents.
 
 ### Features
 
-```text
-PDF
- │
- ├── Text Extraction
- ├── Chunking
- ├── Embeddings
- ├── Semantic Search
- ├── Information Extraction
- └── LLM Analysis
-```
+* PDF processing
+* Text extraction
+* Semantic search
+* Embeddings
+* Question answering
+* Structured information extraction
+* LLM-powered analysis
 
 ---
 
-# 🚗 04 — AI VEHICLE DAMAGE ANALYSIS
+## 🚗 4. AI Vehicle Damage Analysis
 
-Computer vision system designed to analyze vehicle images.
+Computer vision system for analyzing vehicle images and identifying visible damage.
+
+### Pipeline
 
 ```text
 Vehicle Image
-      │
-      ▼
-Computer Vision
-      │
-      ▼
+      ↓
+Computer Vision Model
+      ↓
 Damage Detection
-      │
-      ▼
+      ↓
 Damage Classification
-      │
-      ▼
+      ↓
 AI Analysis
-      │
-      ▼
+      ↓
 Structured Report
 ```
 
 ---
 
-# ⚡ AI API ENGINEERING
+# ⚡ AI API Development
 
-<div align="center">
-
-### Turning AI Models into Developer-Friendly APIs
-
-</div>
+I am interested in turning AI models into **developer-friendly APIs**.
 
 ```text
-        CLIENT
-          │
-          ▼
-     API REQUEST
-          │
-          ▼
-   ┌───────────────┐
-   │ Authentication│
-   └───────┬───────┘
-           │
-           ▼
-      AI BACKEND
-           │
-     ┌─────┴─────┐
-     ▼           ▼
-    RAG         LLM
-     │           │
-     └─────┬─────┘
-           ▼
-      AI RESPONSE
+Client Application
+       ↓
+   API Request
+       ↓
+ Authentication
+       ↓
+   AI Backend
+       ↓
+   LLM / ML Model
+       ↓
+   AI Response
 ```
 
-Example API:
+Example:
 
 ```python
 import requests
@@ -386,7 +298,7 @@ response = requests.post(
         "messages": [
             {
                 "role": "user",
-                "content": "Analyze this document"
+                "content": "Explain this document"
             }
         ]
     }
@@ -397,162 +309,123 @@ print(response.json())
 
 ---
 
-# 🛠️ SKILLS
+# 🛠️ Technical Skills
 
-| Domain        | Technologies                               |
-| ------------- | ------------------------------------------ |
-| Programming   | Python • C++ • SQL                         |
-| Generative AI | LLM • RAG • AI Agents • Prompt Engineering |
-| LLM           | Transformers • Hugging Face • LangChain    |
-| ML            | PyTorch • Scikit-learn                     |
-| Vector Search | FAISS • Vector Databases                   |
-| APIs          | FastAPI • REST API                         |
-| Data          | Pandas • NumPy • SQL                       |
-| Deployment    | Docker • Linux • Cloud                     |
-| Tools         | Git • GitHub                               |
-| Visualization | Power BI • Excel                           |
+| Category        | Technologies                             |
+| --------------- | ---------------------------------------- |
+| Programming     | Python, C++, SQL                         |
+| GenAI           | LLMs, RAG, AI Agents, Prompt Engineering |
+| LLM Tools       | Transformers, Hugging Face, LangChain    |
+| ML              | Scikit-learn, PyTorch                    |
+| Vector Search   | FAISS, Vector Databases                  |
+| APIs            | FastAPI, REST API                        |
+| Data            | Pandas, NumPy, SQL                       |
+| Deployment      | Docker, Linux, Cloud                     |
+| Version Control | Git, GitHub                              |
+| BI              | Power BI, Excel                          |
 
 ---
 
-# 📈 CURRENTLY LEARNING
-
-<div align="center">
+# 📈 Current Focus
 
 ```text
-╔══════════════════════════════════════════════╗
-║             AI ENGINEERING 2026              ║
-╠══════════════════════════════════════════════╣
-║                                              ║
-║  ████████████████████░░  Generative AI       ║
-║  ██████████████████░░░░  LLM Engineering     ║
-║  █████████████████░░░░░  RAG Systems         ║
-║  ████████████████░░░░░░  AI Agents           ║
-║  ███████████████░░░░░░░  Fine-Tuning         ║
-║  ██████████████░░░░░░░░  AI APIs             ║
-║  █████████████░░░░░░░░░  Cloud AI            ║
-║  ████████████░░░░░░░░░░  MLOps               ║
-║                                              ║
-╚══════════════════════════════════════════════╝
+🔥 Generative AI
+🔥 LLM Application Development
+🔥 RAG Systems
+🔥 AI Agents
+🔥 LLM Fine-Tuning
+🔥 Model Deployment
+🔥 AI APIs
+🔥 Cloud AI
+🔥 MLOps
 ```
-
-</div>
 
 ---
 
-# 🎯 2026 MISSION
+# 🎯 2026 Goals
+
+* Build production-grade GenAI applications
+* Deploy open-source LLMs
+* Build scalable AI APIs
+* Learn advanced LLM fine-tuning
+* Work with GPU inference optimization
+* Build AI SaaS products
+* Contribute to open-source AI projects
+* Launch AI products for real-world businesses
+
+---
+
+# 🤝 Open To
 
 ```text
-                 ┌─────────────────────┐
-                 │     AI PRODUCT      │
-                 └──────────┬──────────┘
-                            │
-             ┌──────────────┼──────────────┐
-             ▼              ▼              ▼
-           LLM             RAG          AI AGENT
-             │              │              │
-             └──────────────┼──────────────┘
-                            ▼
-                     AI APPLICATION
-                            │
-                            ▼
-                         API
-                            │
-                            ▼
-                         CLOUD
-                            │
-                            ▼
-                    REAL-WORLD USERS
+AI Engineer Roles
+Generative AI Engineer
+Machine Learning Engineer
+LLM Engineer
+AI/ML Internships
+AI Freelancing
+Open Source Collaboration
+AI Startup Opportunities
 ```
 
-### My Goals
-
-* 🚀 Build production-grade GenAI applications
-* 🧠 Deploy open-source LLMs
-* ⚡ Build scalable AI APIs
-* 🔧 Master LLM fine-tuning
-* ☁️ Deploy AI systems on cloud/GPU infrastructure
-* 🤖 Build autonomous AI agents
-* 💡 Create AI SaaS products
-* 🌍 Contribute to open-source AI
-* 🚀 Turn AI ideas into real products
-
 ---
 
-# 🤝 OPEN TO
+# 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
 
-<img src="https://img.shields.io/badge/AI%20Engineer-00F7FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative%20AI-7B2FF7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM%20Engineer-00FF88?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ML%20Engineer-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Internship-FF1493?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Freelancing-00B0FF?style=for-the-badge"/>
-
-</div>
-
----
-
-# 📊 GITHUB ANALYTICS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Uttam15122005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Uttam15122005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uttam15122005&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 
-</div>
+</p>
 
 ---
 
-# 🔥 CONTRIBUTION STREAK
+# 🔥 Contribution Streak
 
-<div align="center">
+<p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Uttam15122005&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img src="https://streak-stats.demolab.com?user=Uttam15122005&theme=tokyonight&hide_border=true"/>
 
-</div>
+</p>
 
 ---
 
-# 🐍 CONTRIBUTION SNAKE
+# 🐍 Contribution Graph
 
-<div align="center">
+<p align="center">
 
 <img src="https://raw.githubusercontent.com/Uttam15122005/Uttam15122005/output/github-contribution-grid-snake.svg"/>
 
-</div>
+</p>
 
 ---
 
-# 🌐 CONNECT WITH ME
+# 📫 Let's Connect
 
-<div align="center">
+<p align="center">
 
 <a href="mailto:uttamstm15122005@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/uttam-kumar-a26630341/">
-<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/Uttam15122005">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</div>
+</p>
 
 ---
 
-<div align="center">
+<p align="center">
 
-## ⚡ BUILDING AI. SHIPPING PRODUCTS. SOLVING REAL PROBLEMS.
+### ⚡ Building AI. Turning Models into Products.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=AI+is+not+just+a+model.;It's+a+product.;It's+an+experience.;It's+an+engineering+system." />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00B0FF,100:00C853&height=120&section=footer"/>
 
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:00FF88&height=140&section=footer&animation=twinkling"/>
-
-</div>
+</p>
